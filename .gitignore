@@ -1,0 +1,12 @@
+# Källmaterial i projektroten ska inte publiceras.
+# Två äldre PDF-filer innehåller KIA-inloggningsuppgifter.
+/*.pdf
+/*.pptx
+/*.docx
+/KIA.txt
+/tmp/
+
+# Lokala filer
+.DS_Store
+Thumbs.db
+*.log
