@@ -1,0 +1,11 @@
+{
+  "name": "KIA – AHA, OJ, AJ | Bengtsfors kommun",
+  "short_name": "KIA AHA OJ AJ",
+  "description": "Stöd för KIA-rapportering, AHA, OJ, AJ och visselblåsning i Bengtsfors kommun.",
+  "lang": "sv-SE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
