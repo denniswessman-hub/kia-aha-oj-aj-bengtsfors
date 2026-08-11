@@ -1,9 +1,9 @@
-const CACHE_NAME = "kia-bengtsfors-v2";
+const CACHE_NAME = "kia-bengtsfors-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./talmanus.html",
-  "./css/style.css?v=2",
+  "./css/style.css?v=3",
   "./js/config.js",
   "./js/app.js",
   "./manifest.webmanifest",
