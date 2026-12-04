@@ -521,6 +521,7 @@ button { font: inherit; }
   .shortcut-grid { grid-template-columns: 1fr; }
   .alert-panel { grid-template-columns: 1fr; }
   .check-list { columns: 1; }
+  #material-title { hyphens: auto; overflow-wrap: anywhere; }
   .material-actions .button { width: 100%; }
   .script-header { position: static; align-items: flex-start; flex-direction: column; }
   .script-header .button { width: 100%; }
